@@ -1,0 +1,109 @@
+
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
+            background-color: white;
+            color:rgb(19, 9, 9);
+        }
+
+        /* HERO SECTION */
+        .hero {
+            background: rgb(116, 30, 30);
+            color: white;
+            padding: 70px;
+            position: relative;
+            overflow: hidden;
+            margin: 5px;
+        }
+        .hero h1 {
+            font-size: 48px;
+            font-weight: 500;
+            margin-bottom: 10px;
+            letter-spacing: 2px;
+        }
+        .hero h2 {
+            font-size: 24px;
+            font-weight: 700;
+            margin-bottom: 30px;
+            color: white;
+        }
+
+        .hero p {
+            font-size: 14px;
+            line-height: 1.6;
+            margin-bottom: 20px;
+            color: white;
+        }
+
+        /* CLUBS SECTION */
+        .clubs-section {
+            padding: 60px;
+            background-color: white;
+        }
+
+        .section-header {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 50px;
+        }
+
+        .triangle {
+            width: 0;
+            height: 0;
+            border-left: 25px solid transparent;
+            border-right: 0 solid transparent;
+            border-bottom: 40px solid brown;
+        }
+
+        .section-header h3 {
+            font-size: 32px;
+            font-weight: 900;
+            color: #000;
+            letter-spacing: 1px;
+        }
+
+        .clubs-grid {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 40px;
+        }
+
+        .club-card {
+            text-align: center;
+        }
+
+        .club-card h4 {
+            font-size: 16px;
+            font-weight: 700;
+            margin-bottom: 8px;
+            color: #a82e2e;
+        }
+
+        .club-card p {
+            font-size: 13px;
+            color: #666;
+            line-height: 1.4;
+        }
+
+        /* FOOTER SECTION */
+        .footer {
+            background: linear-gradient(135deg, #a82e2e 0%, #8b2323 100%);
+            color: white;
+            padding: 80px 40px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .footer-content {
+            max-width: 700px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .footer h2 {
+            font-size: 42px;
+            font-weight: 900;
+            line-height: 1.2;
+            letter-spacing: 1px;
+        }
